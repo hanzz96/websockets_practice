@@ -1,14 +1,17 @@
 {
   "dependencies": {
+    "jest": "^30.4.2",
     "ws": "^8.19.0"
   },
   "name": "websockets_demo",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "devDependencies": {},
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node index.js",
+    "test": "jest",
+    "lint": "eslint .",
+    "build": "tsc"
   },
   "keywords": [],
   "author": "",
