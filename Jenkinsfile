@@ -2,11 +2,10 @@ pipeline {
     agent any
 
     tools {
-        nodejs "Node18"
+        nodejs "node24"
     }
 
     stages {
-
         stage('Install') {
             steps {
                 sh 'npm ci'
@@ -18,6 +17,5 @@ pipeline {
                 sh 'npm test'
             }
         }
-
     }
 }
